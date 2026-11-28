@@ -51,6 +51,7 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - Practice consistently; even 1-2 problems a day builds strong fundamentals.
 - Review edge cases carefully (empty inputs, single elements, large values).
 - After solving, try to optimize further or explore alternative approaches.
+- **Tip:** After solving a problem, explain the approach out loud or write a short summary. This reinforces understanding.
 
 ## Resources
 
@@ -59,3 +60,6 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - [Java Documentation](https://docs.oracle.com/en/java/) — official language reference.
 
 Happy coding!
+
+---
+*Last updated: 2026-11-28*
