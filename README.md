@@ -52,6 +52,7 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - Review edge cases carefully (empty inputs, single elements, large values).
 - After solving, try to optimize further or explore alternative approaches.
 - **Tip:** After solving a problem, explain the approach out loud or write a short summary. This reinforces understanding.
+- **Tip:** When reviewing solutions, compare iterative vs recursive versions for the same problem (e.g. binary search) to solidify both styles.
 
 ## Resources
 
@@ -62,4 +63,4 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 Happy coding!
 
 ---
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-30*
