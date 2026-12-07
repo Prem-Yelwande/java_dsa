@@ -49,10 +49,17 @@ public class Main {
      * Note: For unsorted input the result is undefined. Callers must guarantee sorted order.
      * Tip: for large arrays an early bounds check (target < values[0] || target > values[last])
      * can avoid the loop entirely when the target is clearly outside the range.
+     * Tip: this implementation returns the first matching index if duplicates exist,
+     * but the contract assumes unique values for simplicity.
      */
     static int binarySearch(int[] values, int target) {
         // Guard against null or empty input early to avoid NPE and unnecessary work.
         if (values == null || values.length == 0) {
+            return -1;
+        }
+
+        // Optional early exit for targets outside the range (useful on large arrays).
+        if (target < values[0] || target > values[values.length - 1]) {
             return -1;
         }
 
