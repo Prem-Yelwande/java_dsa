@@ -51,6 +51,8 @@ public class Main {
      * can avoid the loop entirely when the target is clearly outside the range.
      * Tip: this implementation returns the first matching index if duplicates exist,
      * but the contract assumes unique values for simplicity.
+     * Performance note: the early bounds check is especially useful for very large arrays
+     * or when many searches are expected to miss outside the range.
      */
     static int binarySearch(int[] values, int target) {
         // Guard against null or empty input early to avoid NPE and unnecessary work.
