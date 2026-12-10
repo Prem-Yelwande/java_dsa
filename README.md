@@ -54,6 +54,7 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - **Tip:** After solving a problem, explain the approach out loud or write a short summary. This reinforces understanding.
 - **Tip:** When reviewing solutions, compare iterative vs recursive versions for the same problem (e.g. binary search) to solidify both styles.
 - **Tip:** Always note the Big-O complexity in comments to build analysis skills.
+- **Tip:** After implementing a solution, derive its time and space complexity independently before checking references.
 
 ## Resources
 
@@ -64,4 +65,4 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 Happy coding!
 
 ---
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-10*
