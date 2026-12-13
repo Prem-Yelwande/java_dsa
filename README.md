@@ -43,6 +43,8 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 
 **Tip:** For a better development experience, use an IDE such as IntelliJ IDEA (Community Edition is free) which provides excellent Java support, code completion, and debugging.
 
+**Tip:** VS Code with the "Extension Pack for Java" (by Microsoft) is a lightweight alternative that works well for DSA practice and integrates nicely with Git.
+
 ## Tips for Practice
 
 - Start with easy problems and gradually move to medium/hard.
@@ -65,4 +67,4 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 Happy coding!
 
 ---
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-13*
