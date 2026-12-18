@@ -57,6 +57,7 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - **Tip:** When reviewing solutions, compare iterative vs recursive versions for the same problem (e.g. binary search) to solidify both styles.
 - **Tip:** Always note the Big-O complexity in comments to build analysis skills.
 - **Tip:** After implementing a solution, derive its time and space complexity independently before checking references.
+- **Tip:** For space complexity, remember that recursive solutions often use O(depth) stack space even if auxiliary structures are constant.
 
 ## Resources
 
@@ -67,4 +68,4 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 Happy coding!
 
 ---
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-18*
