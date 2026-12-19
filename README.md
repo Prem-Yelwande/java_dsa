@@ -58,6 +58,7 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 - **Tip:** Always note the Big-O complexity in comments to build analysis skills.
 - **Tip:** After implementing a solution, derive its time and space complexity independently before checking references.
 - **Tip:** For space complexity, remember that recursive solutions often use O(depth) stack space even if auxiliary structures are constant.
+- **Tip:** Explicitly document both average and worst-case complexity when they differ (e.g. quicksort).
 
 ## Resources
 
@@ -68,4 +69,4 @@ java -cp src arrays.TwoSum   # adjust package/class name as needed
 Happy coding!
 
 ---
-*Last updated: 2026-12-18*
+*Last updated: 2026-12-20*
