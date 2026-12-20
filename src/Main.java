@@ -33,6 +33,10 @@ public class Main {
         int nullResult = binarySearch(null, 1);
         System.out.println("Null array search result: " + nullResult + " (expected -1)");
 
+        // Edge case: target below range (early exit)
+        int below = binarySearch(sorted, 1);
+        System.out.println("Target below range: " + below + " (expected -1)");
+
         System.out.println("Binary search: O(log n) time, O(1) space — ideal for large sorted arrays.");
     }
 
@@ -44,7 +48,7 @@ public class Main {
      * Assumes the input array is sorted in ascending order and contains no duplicates.
      * Handles null or empty arrays by returning -1.
      * Mid calculation uses left + (right - left) / 2 to avoid integer overflow.
-     * Edge cases covered: null, empty, missing value, single-element array.
+     * Edge cases covered: null, empty, missing value, single-element array, out-of-range.
      *
      * Note: For unsorted input the result is undefined. Callers must guarantee sorted order.
      * Tip: for large arrays an early bounds check (target < values[0] || target > values[last])
@@ -61,6 +65,7 @@ public class Main {
         }
 
         // Optional early exit for targets outside the range (useful on large arrays).
+        // This avoids entering the loop when the target cannot possibly be present.
         if (target < values[0] || target > values[values.length - 1]) {
             return -1;
         }
