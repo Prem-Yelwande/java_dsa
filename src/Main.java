@@ -37,6 +37,10 @@ public class Main {
         int below = binarySearch(sorted, 1);
         System.out.println("Target below range: " + below + " (expected -1)");
 
+        // Edge case: target above range (early exit)
+        int above = binarySearch(sorted, 100);
+        System.out.println("Target above range: " + above + " (expected -1)");
+
         System.out.println("Binary search: O(log n) time, O(1) space — ideal for large sorted arrays.");
     }
 
@@ -57,6 +61,7 @@ public class Main {
      * but the contract assumes unique values for simplicity.
      * Performance note: the early bounds check is especially useful for very large arrays
      * or when many searches are expected to miss outside the range.
+     * The early-exit path keeps average-case cost low for out-of-range queries.
      */
     static int binarySearch(int[] values, int target) {
         // Guard against null or empty input early to avoid NPE and unnecessary work.
