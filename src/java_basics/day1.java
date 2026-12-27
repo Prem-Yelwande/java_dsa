@@ -28,6 +28,8 @@ public class day1 {
             return;
         }
 
+        // Circumference = 2 * π * r ; Area = π * r²
+        // Units of the result match the units of the radius input.
         double circumference = 2 * Math.PI * radius;
         double area = Math.PI * radius * radius;
         System.out.printf("Circumference: %.2f%n", circumference);
