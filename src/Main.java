@@ -42,6 +42,7 @@ public class Main {
         System.out.println("Target above range: " + above + " (expected -1)");
 
         System.out.println("Binary search: O(log n) time, O(1) space — ideal for large sorted arrays.");
+        System.out.println("Remember: input must be sorted in ascending order for correct results.");
     }
 
     /**
@@ -62,6 +63,7 @@ public class Main {
      * Performance note: the early bounds check is especially useful for very large arrays
      * or when many searches are expected to miss outside the range.
      * The early-exit path keeps average-case cost low for out-of-range queries.
+     * Additional tip: always document the precondition (sorted input) near the call site.
      */
     static int binarySearch(int[] values, int target) {
         // Guard against null or empty input early to avoid NPE and unnecessary work.
